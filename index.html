@@ -587,8 +587,6 @@
 
           <p class="hero-tagline"><!-- TAGLINE HERE --> Serving this community is my passion. <br>Now I want to serve it from office.
           </p>
-
-          <a class="btn" href="#involved">Join the campaign</a>
         </div>
 
       </div>
@@ -765,77 +763,6 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       5. GET INVOLVED
-       ------------------------------------------------------------
-       Web3Forms submission form — submissions are emailed to David.
-       No JavaScript needed. After submitting, the visitor is sent to
-       thank-you.html (see the hidden "redirect" field).
-       ============================================================ -->
-  <section id="involved" class="involved-section">
-    <div class="container">
-      <h2 class="section-title">Get Involved</h2>
-      <p class="involved-lead">
-        Want to help? David would love to hear from you, whether you want a sign on your lawn,
-        a few hours to help out at an event, to chip in, or you just have a question about where he stands.
-      </p>
-
-      <form class="involved-form" id="involved-form" action="https://api.web3forms.com/submit" method="POST">
-
-        <input type="hidden" name="access_key" value="998e22a7-1b0d-4055-a18f-fff49e8781f8">
-
-        <!-- Subject line of the email David receives -->
-        <input type="hidden" name="subject" value="New message from davidscarlatescu.com">
-        <input type="hidden" name="from_name" value="David Scarlatescu Campaign Website">
-
-        <!-- After submitting, send the visitor to the thank-you page. -->
-        <input type="hidden" name="redirect" value="https://www.davidscarlatescu.com/thank-you.html">
-
-        <!-- Honeypot spam trap: hidden from people, bots fill it in. Leave empty. -->
-        <input type="checkbox" name="botcheck" class="hp-field" style="display:none;" tabindex="-1" autocomplete="off">
-
-        <fieldset>
-          <legend>How would you like to help?</legend>
-          <div class="checkbox-grid">
-            <!-- REMOVE any option David doesn't want; ADD more <label> rows the same way. -->
-            <label class="checkbox-row">
-              <input type="checkbox" name="How they want to help" value="Lawn sign">
-              <span>Put up a lawn sign</span>
-            </label>
-            <label class="checkbox-row">
-              <input type="checkbox" name="How they want to help" value="Volunteer at events">
-              <span>Volunteer at events</span>
-            </label>
-            <label class="checkbox-row">
-              <input type="checkbox" name="How they want to help" value="Make a donation">
-              <span>Make a donation</span>
-            </label>
-            <label class="checkbox-row">
-              <input type="checkbox" name="How they want to help" value="Has a question">
-              <span>I just have a question</span>
-            </label>
-          </div>
-        </fieldset>
-
-        <div>
-          <label class="field-label" for="from-name">Your name</label>
-          <input type="text" id="from-name" name="name" placeholder="Jane Okanagan" autocomplete="name" required>
-        </div>
-
-        <div>
-          <label class="field-label" for="from-email">Your email <span style="font-weight:400;">(so David can reply)</span></label>
-          <input type="email" id="from-email" name="email" placeholder="you@example.com" autocomplete="email" required>
-        </div>
-
-        <div>
-          <label class="field-label" for="message">Your message</label>
-          <textarea id="message" name="message" placeholder="Tell David how you'd like to help, or ask a question." required></textarea>
-        </div>
-
-        <button type="submit" class="btn">Send message</button>
-      </form>
-    </div>
-  </section>
 
 </main>
 
@@ -844,7 +771,6 @@
      ============================================================ -->
 <footer class="site-footer">
   <div class="container">
-    <p class="footer-contact"><a href="mailto:davidforvernon@gmail.com">davidforvernon@gmail.com</a></p>
 
     <ul class="footer-social">
       <li><a href="https://www.facebook.com/davidforvernon/" rel="noopener">Facebook</a></li>
